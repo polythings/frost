@@ -16,7 +16,7 @@ issues: []
 
 ## Summary
 
-Every request lakeglass makes to a store goes through one layer that counts it, caches what can be cached, and
+Every request frost makes to a store goes through one layer that counts it, caches what can be cached, and
 records what caused it. Each view and each query shows the requests, bytes, and estimated price it cost.
 
 ## Design

@@ -16,7 +16,7 @@ issues: []
 
 ## Summary
 
-A connection is a store URL, credentials, and a mode (read-only by default). lakeglass connects to S3, GCS, Azure
+A connection is a store URL, credentials, and a mode (read-only by default). frost connects to S3, GCS, Azure
 Blob Storage, S3-compatible stores (R2, Tigris, MinIO, Ceph), HTTP(S) files, and local files, from the browser or
 natively.
 

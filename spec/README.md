@@ -1,6 +1,6 @@
 # Specs
 
-lakeglass's design, in the spirit of Rust's RFCs and Python's PEPs, laid out like Timelake's. Start here, people and
+frost's design, in the spirit of Rust's RFCs and Python's PEPs, laid out like Timelake's. Start here, people and
 agents alike.
 
 - **Specs** (`NNNN-name.md`): one feature each, with the same template. A spec says what the feature does and why,
@@ -89,7 +89,7 @@ Milestones are done, in progress, planned, or exploring (an idea being looked in
 | 13 | [Browser app](0013-browser-app.md) | Planned | 2026-10-19 |
 | 14 | [Mac app](0014-mac-app.md) | Planned | 2026-10-19 |
 | 15 | [CLI and local server](0015-cli.md) | Planned | 2026-10-19 |
-| 18 | [Packages and installers](0018-packages.md) | Planned | 2026-10-19 |
+| 18 | [Packages and installers](0018-packages.md) | Planned | 2026-11-29 |
 
 ## Background
 

@@ -1,4 +1,4 @@
-# Contributing to lakeglass
+# Contributing to frost
 
 This is the code guide for everyone who changes this repository, people and AI agents alike. Formatters and linters
 enforce the mechanical rules (see [Checks](#checks)). This guide covers what they can't: how code should read.
@@ -29,7 +29,7 @@ enforce the mechanical rules (see [Checks](#checks)). This guide covers what the
 
 ## Credit
 
-lakeglass learns from other projects' ideas, never from copying their code. [PRIOR_ART.md](PRIOR_ART.md) lists the
+frost learns from other projects' ideas, never from copying their code. [PRIOR_ART.md](PRIOR_ART.md) lists the
 ideas we took and the projects we're studying.
 
 - **Never copy code**, whatever its license: not by pasting, and not by translating it into another language.

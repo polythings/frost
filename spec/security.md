@@ -7,8 +7,8 @@ updated: 2026-10-19
 
 ## Summary
 
-lakeglass handles cloud credentials, reads untrusted files, and can write when the user allows it. Credentials go only
-to the store they belong to, never through a lakeglass server; writes are off unless turned on per connection; and
+frost handles cloud credentials, reads untrusted files, and can write when the user allows it. Credentials go only
+to the store they belong to, never through a frost server; writes are off unless turned on per connection; and
 every file is parsed defensively.
 
 ## Design
@@ -16,7 +16,7 @@ every file is parsed defensively.
 ### Credentials
 
 - **Browser (spec 13):** the user enters an access key, a session token, a SAS token, or presigned URLs, or connects
-  to a public bucket. Requests go from the browser straight to the store; the lakeglass website has no server that
+  to a public bucket. Requests go from the browser straight to the store; the frost website has no server that
   sees them. Keys stay in memory for the session unless the user chooses to remember a connection, which stores it in
   the browser's local storage, with a warning that anything running on the page's origin could read it. The docs
   recommend short-lived, read-only, prefix-scoped keys.
@@ -38,14 +38,14 @@ produces an error with the offset where parsing stopped, never a crash.
 
 ### No telemetry
 
-lakeglass sends nothing anywhere except requests to the stores, catalogs, and engines the user configured. The
+frost sends nothing anywhere except requests to the stores, catalogs, and engines the user configured. The
 website serves static files only.
 
 ## Decisions
 
 | ID | Decision | Status |
 |---|---|---|
-| D12 | No lakeglass server ever handles a user's credentials or data; the website is static. | Proposed |
+| D12 | No frost server ever handles a user's credentials or data; the website is static. | Proposed |
 | D13 | Browser connections are kept in memory unless the user chooses to remember them. | Proposed |
 | D14 | The CLI server listens on localhost with a per-launch token. No telemetry anywhere. | Proposed |
 

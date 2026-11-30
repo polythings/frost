@@ -18,7 +18,7 @@ issues: [3]
 
 Later, after the open formats: connect to Snowflake, BigQuery, and Redshift through their APIs to list databases and
 tables, show what each warehouse exposes about storage (micro-partitions, clustering depth, partitions and clusters),
-and run SQL there as a remote engine. Where a warehouse manages Iceberg tables in the user's bucket, lakeglass links
+and run SQL there as a remote engine. Where a warehouse manages Iceberg tables in the user's bucket, frost links
 the warehouse table to the files.
 
 ## Design
@@ -33,9 +33,9 @@ To be written when the milestone starts. Each warehouse is a connection type (sp
 
 ## Open questions and issues
 
-- [#3](https://github.com/polythings/lakeglass/issues/3) Scope, when the milestone starts.
+- [#3](https://github.com/polythings/frost/issues/3) Scope, when the milestone starts.
 
 ## History
 
-- 2026-10-19: proposed after [#3](https://github.com/polythings/lakeglass/issues/3): yes in the future, open formats
+- 2026-10-19: proposed after [#3](https://github.com/polythings/frost/issues/3): yes in the future, open formats
   first.

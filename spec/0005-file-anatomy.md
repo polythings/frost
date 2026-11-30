@@ -17,7 +17,7 @@ issues: []
 
 ## Summary
 
-For each data or metadata file, lakeglass shows its anatomy (where every part sits in the file, its size, its encoding,
+For each data or metadata file, frost shows its anatomy (where every part sits in the file, its size, its encoding,
 and the statistics and indexes it carries) and its rows. Anatomy is read from footers and headers with range
 requests; rows are read on demand with a limit. All formats fill one shared model, so the interface draws them the
 same way.

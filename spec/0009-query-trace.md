@@ -26,7 +26,7 @@ points at what would let it read less.
 
 ### Two sources
 
-1. **lakeglass's own pruning walk:** given the query's filter on one table, it walks the metadata tree (spec 6) and
+1. **frost's own pruning walk:** given the query's filter on one table, it walks the metadata tree (spec 6) and
    the file anatomy (spec 5) and records each decision with its reason ("manifest skipped: partition range 2026-09
    doesn't overlap", "file skipped: max(ts) < lower bound", "row group skipped: page index"). It works without
    running the query, for any table format with statistics.
@@ -51,7 +51,7 @@ items skipped grouped by reason, requests, bytes, and time. Each item links to i
 
 | ID | Decision | Status |
 |---|---|---|
-| D26 | The trace combines lakeglass's own pruning walk with the engine's plan and counted requests. | Proposed |
+| D26 | The trace combines frost's own pruning walk with the engine's plan and counted requests. | Proposed |
 
 ## Open questions and issues
 

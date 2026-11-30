@@ -36,13 +36,13 @@ plans, and cost.
 
 | Engine | Browser | Native | Reads | Requests counted | Milestone |
 |--------|---------|--------|-------|------------------|-----------|
-| DataFusion | WASM, single-threaded | In-process | Parquet, Arrow, CSV, JSON, Avro; tables through lakeglass's table readers | Yes | v0 |
+| DataFusion | WASM, single-threaded | In-process | Parquet, Arrow, CSV, JSON, Avro; tables through frost's table readers | Yes | v0 |
 | DuckDB | DuckDB-wasm in a worker | duckdb-rs | Parquet, CSV, JSON; Iceberg and DuckLake extensions (Delta only natively) | What DuckDB reports | v0 |
 | Polars | – | In-process | Parquet, IPC, CSV; Iceberg and Delta scans | Partly | Desktop |
 | Flight SQL, Trino, Spark Connect | Over HTTP where CORS allows | Remote | Through their own catalogs | No | Later |
 
 The interface offers an engine for a table only if it can read it; others are listed as unavailable with the reason.
-In-process engines get credentials from lakeglass in memory, never in SQL text.
+In-process engines get credentials from frost in memory, never in SQL text.
 
 DuckDB-wasm runs multi-threaded only on pages served with COOP and COEP headers; the website sets them (spec 13).
 

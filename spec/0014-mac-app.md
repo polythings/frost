@@ -28,10 +28,10 @@ run table writes (spec 11).
 - **Headers:** COOP and COEP set through Tauri's security headers.
 - **Distribution:** `.dmg` from GitHub Releases and a Homebrew cask (spec 18). Signing with a Developer ID
   certificate and notarization are needed for both, since Homebrew casks must pass Gatekeeper
-  ([#9](https://github.com/polythings/lakeglass/issues/9)).
+  ([#9](https://github.com/polythings/frost/issues/9)).
 - **Updates:** Tauri's updater against GitHub Releases, signed.
 - Electron would also run the full Next.js server, at roughly a hundred megabytes more per download; nothing in
-  lakeglass needs a Node server, so Tauri.
+  frost needs a Node server, so Tauri.
 
 ## Decisions
 
@@ -41,8 +41,8 @@ run table writes (spec 11).
 
 ## Open questions and issues
 
-- [#9](https://github.com/polythings/lakeglass/issues/9) Apple Developer account for signing and notarization.
+- [#9](https://github.com/polythings/frost/issues/9) Apple Developer account for signing and notarization.
 
 ## History
 
-- 2026-10-19: proposed after [#7](https://github.com/polythings/lakeglass/issues/7).
+- 2026-10-19: proposed after [#7](https://github.com/polythings/frost/issues/7).

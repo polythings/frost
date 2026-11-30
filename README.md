@@ -1,4 +1,4 @@
-# lakeglass
+# frost
 
 An app for looking inside object storage: point it at a bucket and it finds what's there (Iceberg, Delta Lake,
 Hudi, Paimon, Lance, and other tables, or plain files) and lets you browse tables, metadata files, and data files,
