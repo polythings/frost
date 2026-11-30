@@ -26,7 +26,7 @@ current metadata pointer; the tables then open in the same table explorer (spec 
 - **Browser:** Iceberg REST and S3 Tables work over HTTP subject to CORS; Glue needs signed AWS API calls (CORS
   allowed by AWS APIs only where the service supports it); Hive Metastore (Thrift) and Postgres need the native
   backend.
-- **Credential vending:** where the catalog hands out storage credentials (Iceberg REST), lakeglass uses them for that
+- **Credential vending:** where the catalog hands out storage credentials (Iceberg REST), frost uses them for that
   table's files and says so.
 
 ## Decisions

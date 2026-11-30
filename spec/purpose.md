@@ -7,7 +7,7 @@ updated: 2026-10-19
 
 ## Summary
 
-lakeglass is an open-source (Apache-2.0) app for looking inside object storage. It connects to a bucket, finds the
+frost is an open-source (Apache-2.0) app for looking inside object storage. It connects to a bucket, finds the
 tables and files stored there, and shows them: tables, metadata files, data files down to their pages, query results
 from pluggable engines, how a query reads a table, and what could be stored better. It runs in the browser, as a Mac
 app, and from the command line. This page holds the requirements as stated, the goals and non-goals, and the terms the
@@ -51,7 +51,7 @@ specs use.
 
 ### Non-goals (for now)
 
-- Being a catalog or a query engine of its own: lakeglass reads catalogs and embeds engines.
+- Being a catalog or a query engine of its own: frost reads catalogs and embeds engines.
 - Monitoring and alerts over time.
 - Proprietary warehouses (spec 17 explores them later).
 
@@ -59,7 +59,7 @@ specs use.
 
 | Term | Meaning |
 |------|---------|
-| **Connection** | A store or catalog lakeglass is connected to, with its credentials and its mode (read-only or write) (spec 1). |
+| **Connection** | A store or catalog frost is connected to, with its credentials and its mode (read-only or write) (spec 1). |
 | **Backend** | Where the Rust core runs: in the browser as WebAssembly, or natively in the Mac app or CLI ([architecture](architecture.md)). |
 | **Store map** | What detection found in a store: prefixes labelled as tables, file sets, or unknown (spec 3). |
 | **Table** | Files plus metadata that define one table: Iceberg, Delta, Hudi, Paimon, Lance, DuckLake, or a Hive-style directory (spec 6). |
@@ -67,7 +67,7 @@ specs use.
 | **Metadata file** | A file that describes a table or a file set rather than holding rows. |
 | **Data file** | A file that holds rows: Parquet, ORC, Avro, Arrow IPC, Vortex, Lance, SSTable (spec 5). |
 | **Anatomy** | The byte layout of one file: header, row groups or segments, column chunks, pages, footer, indexes (spec 5). |
-| **Engine** | A query engine lakeglass embeds or connects to (spec 8). |
+| **Engine** | A query engine frost embeds or connects to (spec 8). |
 | **Trace** | How one query read a table: metadata read, files and row groups skipped and why, requests and bytes (spec 9). |
 | **Check** | A rule that finds a way a table or file could be stored better (spec 10). |
 
@@ -75,11 +75,11 @@ specs use.
 
 | ID | Decision | Status |
 |---|---|---|
-| D1 | Name: **lakeglass**. Crates `lakeglass` and `lakeglass-<part>`, npm `lakeglass` and `@polythings/lakeglass-*`, PyPI `lakeglass`. | Accepted |
-| D2 | Its own public repository, `github.com/polythings/lakeglass`, independent of Timelake. It reads Timelake tables as Iceberg tables. | Accepted |
+| D1 | Name: **frost**. The command and the workspace crates are `frost` and `frost-<part>`; the published package names are open, since the plain name is taken on crates.io, npm, and PyPI ([#15](https://github.com/polythings/frost/issues/15)). | Accepted |
+| D2 | Its own public repository, `github.com/polythings/frost`, independent of Timelake. It reads Timelake tables as Iceberg tables. | Accepted |
 | D3 | License: **Apache License 2.0**. | Accepted |
-| D4 | "pig" in the original ask meant **Puffin**, Iceberg's statistics and deletion-vector files ([#2](https://github.com/polythings/lakeglass/issues/2)). | Accepted |
-| D5 | Open formats first; proprietary warehouses later (spec 17, [#3](https://github.com/polythings/lakeglass/issues/3)). | Accepted |
+| D4 | "pig" in the original ask meant **Puffin**, Iceberg's statistics and deletion-vector files ([#2](https://github.com/polythings/frost/issues/2)). | Accepted |
+| D5 | Open formats first; proprietary warehouses later (spec 17, [#3](https://github.com/polythings/frost/issues/3)). | Accepted |
 
 ## History
 

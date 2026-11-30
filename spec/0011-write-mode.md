@@ -16,7 +16,7 @@ issues: []
 
 ## Summary
 
-lakeglass can change data, but only on a connection where the user has turned write mode on, and it makes the danger
+frost can change data, but only on a connection where the user has turned write mode on, and it makes the danger
 plain at every step: a warning when it's turned on, a red banner on every screen while it's on, a preview of exactly
 what each action will write or delete, and a typed confirmation before it runs. Table operations go through each
 format's own commit protocol; nothing edits a table's files behind its metadata.
@@ -75,6 +75,6 @@ None open.
 
 ## History
 
-- 2026-10-19: proposed after [#4](https://github.com/polythings/lakeglass/issues/4): writing allowed, with the dangers
+- 2026-10-19: proposed after [#4](https://github.com/polythings/frost/issues/4): writing allowed, with the dangers
   made very clear.
 - 2026-10-20: Iceberg table actions through lakekit's commit, in the browser too (D8).

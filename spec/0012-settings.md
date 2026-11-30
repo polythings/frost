@@ -17,7 +17,7 @@ issues: []
 
 ## Summary
 
-Every check and every read that can cost much is a named setting, so a user can see and change what lakeglass does
+Every check and every read that can cost much is a named setting, so a user can see and change what frost does
 and what it costs. Settings are named for the mechanism they change, and each is documented with its trade-off and
 why its default is what it is.
 
@@ -28,7 +28,7 @@ why its default is what it is.
 - **Scopes**, most specific wins: default → user config (a file natively, browser storage on the website) →
   connection → session → a single view or query.
 - **Every check** has `checks.<id>.enabled` and its thresholds.
-- **One registry** in `lakeglass-core` lists every setting with type, default, scope, and doc text; the CLI, the
+- **One registry** in `frost-core` lists every setting with type, default, scope, and doc text; the CLI, the
   settings screen, and the docs come from it.
 
 Named so far: `store.list_max_objects`, `store.footer_prefetch_bytes`, `store.max_concurrent_requests`,

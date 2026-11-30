@@ -1,12 +1,12 @@
 # Prior art
 
-This file credits the ideas lakeglass takes from other open-source projects and keeps notes on what we're studying. We
-take ideas, never code. How to credit is in [CONTRIBUTING.md](CONTRIBUTING.md#credit); how lakeglass compares with
+This file credits the ideas frost takes from other open-source projects and keeps notes on what we're studying. We
+take ideas, never code. How to credit is in [CONTRIBUTING.md](CONTRIBUTING.md#credit); how frost compares with
 other tools is in [spec/landscape.md](spec/landscape.md).
 
 ## Foundations
 
-| Project | License | What lakeglass uses |
+| Project | License | What frost uses |
 |---|---|---|
 | [lakekit](https://github.com/polythings/lakekit) | Apache-2.0 | Table format metadata read and written without I/O, in the browser and natively (D8); a sibling project |
 
@@ -14,7 +14,7 @@ other tools is in [spec/landscape.md](spec/landscape.md).
 
 Methods we plan to adopt and implement ourselves. Licenses checked on 2026-10-19.
 
-| Idea | From | License of the source | Where in lakeglass |
+| Idea | From | License of the source | Where in frost |
 |---|---|---|---|
 | Sizing prefixes from S3 Inventory reports instead of listing, and comparing two report dates to see growth | [treeverse/lakeview](https://github.com/treeverse/lakeview) | Apache-2.0 | Store sizes (spec 4) |
 | Drill-down disk usage by directory | [ncdu](https://dev.yorhel.nl/ncdu) | MIT | Store map (spec 3) |
@@ -31,4 +31,4 @@ Methods we plan to adopt and implement ourselves. Licenses checked on 2026-10-19
 | [Apache XTable](https://github.com/apache/incubator-xtable) | Apache-2.0 | One model of a table across Iceberg, Delta, and Hudi metadata |
 | [lance-data-viewer](https://github.com/lance-format/lance-data-viewer) | MIT | Browsing Lance tables |
 | [hyparquet](https://github.com/hyparam/hyparquet), [hightable](https://github.com/hyparam/hightable) | MIT | Pure-JS Parquet reads by range; a virtualized table for large results |
-| [lake-pulse](https://github.com/adobe/lake-pulse) | MIT / Apache-2.0 | Table health across formats: breaking schema changes, snapshot retention against age, deletion-vector load, and scores per area; candidates for the checks ([#13](https://github.com/polythings/lakeglass/issues/13)) |
+| [lake-pulse](https://github.com/adobe/lake-pulse) | MIT / Apache-2.0 | Table health across formats: breaking schema changes, snapshot retention against age, deletion-vector load, and scores per area; candidates for the checks ([#13](https://github.com/polythings/frost/issues/13)) |

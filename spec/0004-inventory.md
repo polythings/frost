@@ -17,12 +17,12 @@ issues: []
 ## Summary
 
 Listing a bucket with billions of objects is slow and costs millions of LIST requests. S3 Inventory and GCS Storage
-Insights already write the full object list as Parquet or CSV on a schedule; lakeglass can read those reports to size
+Insights already write the full object list as Parquet or CSV on a schedule; frost can read those reports to size
 every prefix and compare two report dates to show growth.
 
 ## Design
 
-- A connection can name an inventory location; lakeglass finds the newest report from its manifest and reads it with
+- A connection can name an inventory location; frost finds the newest report from its manifest and reads it with
   DataFusion (spec 8).
 - The store map (spec 3) uses the report for sizes and counts, and LIST only for the prefixes the user opens.
 - The report's date is shown on every number taken from it.

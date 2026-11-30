@@ -17,8 +17,8 @@ issues: [10]
 
 ## Summary
 
-lakeglass runs in the browser with nothing to install: a static Next.js site whose Rust core runs as WebAssembly in a
-Web Worker and talks to the store directly. No lakeglass server sees credentials or data. Buckets need a CORS rule
+frost runs in the browser with nothing to install: a static Next.js site whose Rust core runs as WebAssembly in a
+Web Worker and talks to the store directly. No frost server sees credentials or data. Buckets need a CORS rule
 that allows the site's origin; the app detects a missing rule and shows the exact one to add.
 
 ## Design
@@ -26,7 +26,7 @@ that allows the site's origin; the app detects a missing rule and shows the exac
 ### Pieces
 
 - Next.js static export ([architecture](architecture.md)); the site serves only static files.
-- `lakeglass-wasm` in a Web Worker: store access, detection, anatomy, table readers, checks, DataFusion.
+- `frost-wasm` in a Web Worker: store access, detection, anatomy, table readers, checks, DataFusion.
 - DuckDB-wasm in a second worker as the second engine (spec 8).
 - COOP and COEP headers on every page, so DuckDB-wasm and DataFusion can use threads where they support them.
 
@@ -63,8 +63,8 @@ over the limit say so and suggest the Mac app or the CLI.
 
 ## Open questions and issues
 
-- [#10](https://github.com/polythings/lakeglass/issues/10) Where the site is hosted before a domain.
+- [#10](https://github.com/polythings/frost/issues/10) Where the site is hosted before a domain.
 
 ## History
 
-- 2026-10-19: proposed after [#1](https://github.com/polythings/lakeglass/issues/1): browser-based from the start.
+- 2026-10-19: proposed after [#1](https://github.com/polythings/frost/issues/1): browser-based from the start.

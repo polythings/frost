@@ -3,7 +3,7 @@ number: 5
 title: Write mode
 status: planned
 updated: 2026-10-19
-description: Change data from lakeglass on connections where write mode is on: object operations, expiring snapshots, removing orphans, compaction, and running fixes from findings, with previews and confirmations.
+description: Change data from frost on connections where write mode is on: object operations, expiring snapshots, removing orphans, compaction, and running fixes from findings, with previews and confirmations.
 specs: [10, 11]
 ---
 

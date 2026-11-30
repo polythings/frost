@@ -3,7 +3,7 @@ number: 2
 title: Desktop: Mac app and CLI
 status: planned
 updated: 2026-10-19
-description: The same interface as a signed Mac app and from `lakeglass open`, with the core running natively: no CORS rules, system credentials, every engine.
+description: The same interface as a signed Mac app and from `frost open`, with the core running natively: no CORS rules, system credentials, every engine.
 specs: [14, 15, 18]
 ---
 

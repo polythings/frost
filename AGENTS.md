@@ -1,6 +1,6 @@
 # Agent instructions
 
-lakeglass: an app for exploring data lakes, lakehouses, and plain object storage. A Next.js interface (`app/`) over a
+frost: an app for exploring data lakes, lakehouses, and plain object storage. A Next.js interface (`app/`) over a
 Rust core (`crates/`) that runs as WebAssembly in the browser and natively in the Mac app and CLI. The project is in
 design: [spec/](spec/README.md) has one spec per part, with its status. Open questions are GitHub issues.
 

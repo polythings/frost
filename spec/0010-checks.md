@@ -20,8 +20,8 @@ issues: [13]
 
 Checks look for ways a table, file, or store could be stored better and report findings: what was found, the
 evidence (numbers and the files they come from), why it matters (requests, bytes, or time it costs), and the usual
-fix as SQL or a command for the user's engine. In write mode some fixes can run from lakeglass (spec 11); otherwise
-lakeglass only shows them. Every check can be turned off and has its thresholds as settings.
+fix as SQL or a command for the user's engine. In write mode some fixes can run from frost (spec 11); otherwise
+frost only shows them. Every check can be turned off and has its thresholds as settings.
 
 ## Design
 
@@ -61,9 +61,9 @@ Each check names the formats it applies to; format crates add their own.
 
 ## Open questions and issues
 
-- [#13](https://github.com/polythings/lakeglass/issues/13) Checks: which table-health ideas from lake-pulse to adopt?
+- [#13](https://github.com/polythings/frost/issues/13) Checks: which table-health ideas from lake-pulse to adopt?
 
 ## History
 
 - 2026-10-19: proposed.
-- 2026-10-21: lake-pulse's metrics compared with the checks ([#13](https://github.com/polythings/lakeglass/issues/13)).
+- 2026-10-21: lake-pulse's metrics compared with the checks ([#13](https://github.com/polythings/frost/issues/13)).
